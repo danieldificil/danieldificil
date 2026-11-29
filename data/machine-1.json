@@ -10,6 +10,18 @@
  ],
  "events": [
   {
+   "agent": "robin",
+   "n": 1,
+   "on": "2026-11-28",
+   "type": "routine"
+  },
+  {
+   "agent": "vegapunk",
+   "n": 1,
+   "on": "2026-11-28",
+   "type": "task"
+  },
+  {
    "agent": "vegapunk",
    "n": 1,
    "on": "2026-11-27",
@@ -68,31 +80,19 @@
    "n": 1,
    "on": "2026-11-27",
    "type": "routine"
-  },
-  {
-   "agent": "franky",
-   "n": 3,
-   "on": "2026-11-27",
-   "type": "franky_fixed"
-  },
-  {
-   "agent": "franky",
-   "n": 2,
-   "on": "2026-11-27",
-   "type": "franky_fixed"
   }
  ],
- "generated_on": "2026-11-27",
+ "generated_on": "2026-11-28",
  "last_action": {
-  "agent": "vegapunk",
-  "on": "2026-11-27"
+  "agent": "robin",
+  "on": "2026-11-28"
  },
  "machine": "machine-1",
  "metrics": {
   "pre_review_blocks": 5,
   "prs_fixed": 6,
   "qa_catches": 1,
-  "tasks": 18
+  "tasks": 19
  },
  "sector": "Engineering",
  "window_days": 7
