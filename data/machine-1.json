@@ -10,89 +10,89 @@
  ],
  "events": [
   {
-   "agent": "korosensei",
-   "n": 1,
-   "on": "2026-12-02",
-   "type": "task"
-  },
-  {
-   "agent": "korosensei",
-   "n": 1,
-   "on": "2026-12-02",
-   "type": "task"
-  },
-  {
-   "agent": "nami",
-   "n": 1,
-   "on": "2026-12-02",
-   "type": "routine"
-  },
-  {
-   "agent": "robin",
-   "n": 1,
-   "on": "2026-12-02",
-   "type": "routine"
-  },
-  {
-   "agent": "korosensei",
-   "n": 1,
-   "on": "2026-12-02",
-   "type": "task"
-  },
-  {
-   "agent": "nami",
-   "n": 1,
-   "on": "2026-12-02",
-   "type": "routine"
-  },
-  {
    "agent": "franky",
-   "n": 1,
-   "on": "2026-12-02",
-   "type": "franky_fixed"
-  },
-  {
-   "agent": "franky",
-   "n": 9,
-   "on": "2026-12-02",
+   "n": 0,
+   "on": "2026-12-03",
    "type": "franky_fixed"
   },
   {
    "agent": "franky",
    "n": 1,
-   "on": "2026-12-02",
+   "on": "2026-12-03",
+   "type": "franky_fixed"
+  },
+  {
+   "agent": "korosensei",
+   "n": 1,
+   "on": "2026-12-03",
+   "type": "task"
+  },
+  {
+   "agent": "korosensei",
+   "n": 1,
+   "on": "2026-12-03",
+   "type": "task"
+  },
+  {
+   "agent": "franky",
+   "n": 1,
+   "on": "2026-12-03",
+   "type": "franky_fixed"
+  },
+  {
+   "agent": "franky",
+   "n": 1,
+   "on": "2026-12-03",
    "type": "task"
   },
   {
    "agent": "franky",
    "n": 3,
-   "on": "2026-12-02",
+   "on": "2026-12-03",
    "type": "franky_fixed"
   },
   {
-   "agent": "korosensei",
+   "agent": "franky",
    "n": 1,
-   "on": "2026-12-02",
+   "on": "2026-12-03",
    "type": "task"
   },
   {
    "agent": "franky",
    "n": 1,
-   "on": "2026-12-02",
+   "on": "2026-12-03",
    "type": "task"
+  },
+  {
+   "agent": "nami",
+   "n": 1,
+   "on": "2026-12-03",
+   "type": "routine"
+  },
+  {
+   "agent": "franky",
+   "n": 1,
+   "on": "2026-12-03",
+   "type": "franky_fixed"
+  },
+  {
+   "agent": "franky",
+   "n": 1,
+   "on": "2026-12-03",
+   "type": "franky_fixed"
   }
  ],
- "generated_on": "2026-12-02",
+ "generated_on": "2026-12-03",
  "last_action": {
-  "agent": "korosensei",
-  "on": "2026-12-02"
+  "agent": "franky",
+  "on": "2026-12-03"
  },
  "machine": "machine-1",
  "metrics": {
-  "pre_review_blocks": 2,
-  "prs_fixed": 6,
+  "pre_review_blocks": 0,
+  "prs_fixed": 9,
   "qa_catches": 1,
-  "tasks": 32
+  "tasks": 36
  },
  "sector": "Engineering",
  "window_days": 7
