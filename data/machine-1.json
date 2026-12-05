@@ -10,89 +10,89 @@
  ],
  "events": [
   {
-   "agent": "franky",
-   "n": 0,
-   "on": "2026-12-03",
-   "type": "franky_fixed"
+   "agent": "vegapunk",
+   "n": 1,
+   "on": "2026-12-04",
+   "type": "routine"
   },
   {
-   "agent": "franky",
+   "agent": "chopper",
    "n": 1,
-   "on": "2026-12-03",
-   "type": "franky_fixed"
+   "on": "2026-12-04",
+   "type": "routine"
   },
   {
    "agent": "korosensei",
    "n": 1,
-   "on": "2026-12-03",
-   "type": "task"
-  },
-  {
-   "agent": "korosensei",
-   "n": 1,
-   "on": "2026-12-03",
-   "type": "task"
-  },
-  {
-   "agent": "franky",
-   "n": 1,
-   "on": "2026-12-03",
-   "type": "franky_fixed"
-  },
-  {
-   "agent": "franky",
-   "n": 1,
-   "on": "2026-12-03",
-   "type": "task"
-  },
-  {
-   "agent": "franky",
-   "n": 3,
-   "on": "2026-12-03",
-   "type": "franky_fixed"
-  },
-  {
-   "agent": "franky",
-   "n": 1,
-   "on": "2026-12-03",
-   "type": "task"
-  },
-  {
-   "agent": "franky",
-   "n": 1,
-   "on": "2026-12-03",
-   "type": "task"
-  },
-  {
-   "agent": "nami",
-   "n": 1,
-   "on": "2026-12-03",
+   "on": "2026-12-04",
    "type": "routine"
   },
   {
    "agent": "franky",
    "n": 1,
-   "on": "2026-12-03",
-   "type": "franky_fixed"
+   "on": "2026-12-04",
+   "type": "routine"
   },
   {
-   "agent": "franky",
+   "agent": "robin",
+   "n": 1,
+   "on": "2026-12-04",
+   "type": "routine"
+  },
+  {
+   "agent": "nami",
+   "n": 1,
+   "on": "2026-12-04",
+   "type": "routine"
+  },
+  {
+   "agent": "nami",
+   "n": 1,
+   "on": "2026-12-04",
+   "type": "routine"
+  },
+  {
+   "agent": "korosensei",
+   "n": 1,
+   "on": "2026-12-04",
+   "type": "routine"
+  },
+  {
+   "agent": "robin",
+   "n": 1,
+   "on": "2026-12-04",
+   "type": "routine"
+  },
+  {
+   "agent": "nami",
+   "n": 1,
+   "on": "2026-12-04",
+   "type": "routine"
+  },
+  {
+   "agent": "chopper",
+   "n": 1,
+   "on": "2026-12-04",
+   "type": "qa"
+  },
+  {
+   "agent": "robin",
    "n": 1,
    "on": "2026-12-03",
-   "type": "franky_fixed"
+   "type": "routine"
   }
  ],
- "generated_on": "2026-12-03",
+ "generated_on": "2026-12-04",
  "last_action": {
-  "agent": "franky",
-  "on": "2026-12-03"
+  "agent": "vegapunk",
+  "on": "2026-12-04"
  },
  "machine": "machine-1",
  "metrics": {
   "pre_review_blocks": 0,
   "prs_fixed": 9,
   "qa_catches": 1,
-  "tasks": 36
+  "tasks": 32
  },
  "sector": "Engineering",
  "window_days": 7
