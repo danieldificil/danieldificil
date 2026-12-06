@@ -82,7 +82,7 @@
    "type": "routine"
   }
  ],
- "generated_on": "2026-12-04",
+ "generated_on": "2026-12-05",
  "last_action": {
   "agent": "vegapunk",
   "on": "2026-12-04"
@@ -92,7 +92,7 @@
   "pre_review_blocks": 0,
   "prs_fixed": 9,
   "qa_catches": 1,
-  "tasks": 32
+  "tasks": 31
  },
  "sector": "Engineering",
  "window_days": 7
