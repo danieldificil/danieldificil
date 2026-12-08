@@ -10,6 +10,48 @@
  ],
  "events": [
   {
+   "agent": "nami",
+   "n": 1,
+   "on": "2026-12-07",
+   "type": "routine"
+  },
+  {
+   "agent": "robin",
+   "n": 1,
+   "on": "2026-12-07",
+   "type": "routine"
+  },
+  {
+   "agent": "robin",
+   "n": 1,
+   "on": "2026-12-07",
+   "type": "routine"
+  },
+  {
+   "agent": "nami",
+   "n": 1,
+   "on": "2026-12-07",
+   "type": "routine"
+  },
+  {
+   "agent": "nami",
+   "n": 1,
+   "on": "2026-12-07",
+   "type": "routine"
+  },
+  {
+   "agent": "korosensei",
+   "n": 1,
+   "on": "2026-12-07",
+   "type": "task"
+  },
+  {
+   "agent": "nami",
+   "n": 1,
+   "on": "2026-12-07",
+   "type": "routine"
+  },
+  {
    "agent": "vegapunk",
    "n": 1,
    "on": "2026-12-04",
@@ -38,61 +80,19 @@
    "n": 1,
    "on": "2026-12-04",
    "type": "routine"
-  },
-  {
-   "agent": "nami",
-   "n": 1,
-   "on": "2026-12-04",
-   "type": "routine"
-  },
-  {
-   "agent": "nami",
-   "n": 1,
-   "on": "2026-12-04",
-   "type": "routine"
-  },
-  {
-   "agent": "korosensei",
-   "n": 1,
-   "on": "2026-12-04",
-   "type": "routine"
-  },
-  {
-   "agent": "robin",
-   "n": 1,
-   "on": "2026-12-04",
-   "type": "routine"
-  },
-  {
-   "agent": "nami",
-   "n": 1,
-   "on": "2026-12-04",
-   "type": "routine"
-  },
-  {
-   "agent": "chopper",
-   "n": 1,
-   "on": "2026-12-04",
-   "type": "qa"
-  },
-  {
-   "agent": "robin",
-   "n": 1,
-   "on": "2026-12-03",
-   "type": "routine"
   }
  ],
- "generated_on": "2026-12-06",
+ "generated_on": "2026-12-07",
  "last_action": {
-  "agent": "vegapunk",
-  "on": "2026-12-04"
+  "agent": "nami",
+  "on": "2026-12-07"
  },
  "machine": "machine-1",
  "metrics": {
   "pre_review_blocks": 0,
   "prs_fixed": 9,
   "qa_catches": 1,
-  "tasks": 31
+  "tasks": 28
  },
  "sector": "Engineering",
  "window_days": 7
