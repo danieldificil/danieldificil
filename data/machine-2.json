@@ -13,7 +13,37 @@
   {
    "agent": "nami",
    "n": 1,
-   "on": "2026-12-09",
+   "on": "2026-12-10",
+   "type": "routine"
+  },
+  {
+   "agent": "nami",
+   "n": 1,
+   "on": "2026-12-10",
+   "type": "routine"
+  },
+  {
+   "agent": "nami",
+   "n": 1,
+   "on": "2026-12-10",
+   "type": "routine"
+  },
+  {
+   "agent": "nami",
+   "n": 1,
+   "on": "2026-12-10",
+   "type": "routine"
+  },
+  {
+   "agent": "nami",
+   "n": 1,
+   "on": "2026-12-10",
+   "type": "routine"
+  },
+  {
+   "agent": "nami",
+   "n": 1,
+   "on": "2026-12-10",
    "type": "routine"
   },
   {
@@ -25,7 +55,7 @@
   {
    "agent": "nami",
    "n": 1,
-   "on": "2026-12-08",
+   "on": "2026-12-09",
    "type": "routine"
   },
   {
@@ -50,50 +80,20 @@
    "agent": "nami",
    "n": 1,
    "on": "2026-12-08",
-   "type": "routine"
-  },
-  {
-   "agent": "nami",
-   "n": 1,
-   "on": "2026-12-08",
-   "type": "routine"
-  },
-  {
-   "agent": "nami",
-   "n": 1,
-   "on": "2026-12-07",
-   "type": "routine"
-  },
-  {
-   "agent": "nami",
-   "n": 1,
-   "on": "2026-12-07",
-   "type": "routine"
-  },
-  {
-   "agent": "nami",
-   "n": 1,
-   "on": "2026-12-07",
-   "type": "routine"
-  },
-  {
-   "agent": "nami",
-   "n": 1,
-   "on": "2026-12-07",
    "type": "routine"
   }
  ],
- "generated_on": "2026-12-09",
+ "generated_on": "2026-12-10",
  "last_action": {
   "agent": "nami",
-  "on": "2026-12-09"
+  "on": "2026-12-10"
  },
  "machine": "machine-2",
  "metrics": {
   "pre_review_blocks": 0,
   "prs_fixed": 0,
   "qa_catches": 0,
-  "tasks": 1
+  "tasks": 0
  },
  "sector": "Engineering",
  "window_days": 7
