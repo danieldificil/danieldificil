@@ -10,89 +10,89 @@
  ],
  "events": [
   {
-   "agent": "vegapunk",
+   "agent": "franky",
    "n": 1,
-   "on": "2026-12-18",
-   "type": "routine"
+   "on": "2026-12-21",
+   "type": "task"
   },
   {
-   "agent": "chopper",
+   "agent": "nami",
    "n": 1,
-   "on": "2026-12-18",
-   "type": "routine"
-  },
-  {
-   "agent": "korosensei",
-   "n": 1,
-   "on": "2026-12-18",
+   "on": "2026-12-21",
    "type": "routine"
   },
   {
    "agent": "franky",
-   "n": 1,
-   "on": "2026-12-18",
-   "type": "routine"
+   "n": 0,
+   "on": "2026-12-21",
+   "type": "franky_fixed"
   },
   {
-   "agent": "nami",
+   "agent": "franky",
    "n": 1,
-   "on": "2026-12-18",
-   "type": "routine"
+   "on": "2026-12-21",
+   "type": "franky_fixed"
   },
   {
    "agent": "robin",
    "n": 1,
-   "on": "2026-12-18",
+   "on": "2026-12-21",
    "type": "routine"
   },
   {
-   "agent": "korosensei",
-   "n": 1,
-   "on": "2026-12-18",
-   "type": "routine"
+   "agent": "franky",
+   "n": 2,
+   "on": "2026-12-21",
+   "type": "franky_fixed"
   },
   {
-   "agent": "nami",
+   "agent": "franky",
    "n": 1,
-   "on": "2026-12-18",
-   "type": "routine"
-  },
-  {
-   "agent": "chopper",
-   "n": 1,
-   "on": "2026-12-18",
+   "on": "2026-12-21",
    "type": "task"
   },
   {
    "agent": "nami",
    "n": 1,
-   "on": "2026-12-18",
+   "on": "2026-12-21",
    "type": "routine"
   },
   {
    "agent": "nami",
    "n": 1,
-   "on": "2026-12-17",
+   "on": "2026-12-21",
    "type": "routine"
+  },
+  {
+   "agent": "franky",
+   "n": 0,
+   "on": "2026-12-21",
+   "type": "franky_fixed"
+  },
+  {
+   "agent": "franky",
+   "n": 2,
+   "on": "2026-12-21",
+   "type": "franky_fixed"
   },
   {
    "agent": "korosensei",
    "n": 1,
-   "on": "2026-12-17",
+   "on": "2026-12-21",
    "type": "task"
   }
  ],
- "generated_on": "2026-12-20",
+ "generated_on": "2026-12-21",
  "last_action": {
-  "agent": "vegapunk",
-  "on": "2026-12-18"
+  "agent": "franky",
+  "on": "2026-12-21"
  },
  "machine": "machine-1",
  "metrics": {
   "pre_review_blocks": 1,
-  "prs_fixed": 3,
+  "prs_fixed": 4,
   "qa_catches": 0,
-  "tasks": 11
+  "tasks": 13
  },
  "sector": "Engineering",
  "window_days": 7
