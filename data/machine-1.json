@@ -12,87 +12,87 @@
   {
    "agent": "franky",
    "n": 1,
-   "on": "2026-12-21",
-   "type": "task"
+   "on": "2026-12-22",
+   "type": "franky_fixed"
   },
   {
    "agent": "nami",
    "n": 1,
-   "on": "2026-12-21",
+   "on": "2026-12-22",
    "type": "routine"
   },
   {
    "agent": "franky",
-   "n": 0,
-   "on": "2026-12-21",
-   "type": "franky_fixed"
-  },
-  {
-   "agent": "franky",
    "n": 1,
-   "on": "2026-12-21",
-   "type": "franky_fixed"
-  },
-  {
-   "agent": "robin",
-   "n": 1,
-   "on": "2026-12-21",
-   "type": "routine"
-  },
-  {
-   "agent": "franky",
-   "n": 2,
-   "on": "2026-12-21",
-   "type": "franky_fixed"
-  },
-  {
-   "agent": "franky",
-   "n": 1,
-   "on": "2026-12-21",
-   "type": "task"
-  },
-  {
-   "agent": "nami",
-   "n": 1,
-   "on": "2026-12-21",
-   "type": "routine"
-  },
-  {
-   "agent": "nami",
-   "n": 1,
-   "on": "2026-12-21",
-   "type": "routine"
-  },
-  {
-   "agent": "franky",
-   "n": 0,
-   "on": "2026-12-21",
-   "type": "franky_fixed"
-  },
-  {
-   "agent": "franky",
-   "n": 2,
-   "on": "2026-12-21",
+   "on": "2026-12-22",
    "type": "franky_fixed"
   },
   {
    "agent": "korosensei",
    "n": 1,
-   "on": "2026-12-21",
+   "on": "2026-12-22",
    "type": "task"
+  },
+  {
+   "agent": "robin",
+   "n": 1,
+   "on": "2026-12-22",
+   "type": "routine"
+  },
+  {
+   "agent": "nami",
+   "n": 1,
+   "on": "2026-12-22",
+   "type": "routine"
+  },
+  {
+   "agent": "nami",
+   "n": 1,
+   "on": "2026-12-22",
+   "type": "routine"
+  },
+  {
+   "agent": "robin",
+   "n": 1,
+   "on": "2026-12-22",
+   "type": "routine"
+  },
+  {
+   "agent": "franky",
+   "n": 1,
+   "on": "2026-12-22",
+   "type": "franky_fixed"
+  },
+  {
+   "agent": "korosensei",
+   "n": 1,
+   "on": "2026-12-22",
+   "type": "task"
+  },
+  {
+   "agent": "korosensei",
+   "n": 1,
+   "on": "2026-12-22",
+   "type": "task"
+  },
+  {
+   "agent": "nami",
+   "n": 1,
+   "on": "2026-12-22",
+   "type": "routine"
   }
  ],
- "generated_on": "2026-12-21",
+ "generated_on": "2026-12-22",
  "last_action": {
   "agent": "franky",
-  "on": "2026-12-21"
+  "on": "2026-12-22"
  },
  "machine": "machine-1",
  "metrics": {
-  "pre_review_blocks": 1,
-  "prs_fixed": 4,
+  "pre_review_blocks": 3,
+  "prs_fixed": 6,
   "qa_catches": 0,
-  "tasks": 13
+  "tasks": 14
  },
  "sector": "Engineering",
  "window_days": 7
