@@ -82,6 +82,10 @@ def status(generated_on, now):
     return ("on_duty" if days <= MAX_DAYS_ON_DUTY else "low_orbit", days)
 
 
+def _generated(data):
+    return _date(data.get("generated_on")) or date.min
+
+
 def load(data_dir):
     sectors = dict.fromkeys(SECTORS)
     for path in sorted(Path(data_dir).glob("*.json")):
@@ -89,7 +93,10 @@ def load(data_dir):
             data = json.loads(path.read_text(encoding="utf-8"))
         except (OSError, ValueError):
             continue
-        if isinstance(data, dict) and data.get("sector") in sectors:
+        if not isinstance(data, dict) or data.get("sector") not in sectors:
+            continue
+        current = sectors[data["sector"]]
+        if current is None or _generated(data) > _generated(current):
             sectors[data["sector"]] = data
     return sectors
 
