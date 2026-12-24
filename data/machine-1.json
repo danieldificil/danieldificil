@@ -11,88 +11,88 @@
  "events": [
   {
    "agent": "franky",
-   "n": 1,
-   "on": "2026-12-22",
+   "n": 2,
+   "on": "2026-12-23",
    "type": "franky_fixed"
-  },
-  {
-   "agent": "nami",
-   "n": 1,
-   "on": "2026-12-22",
-   "type": "routine"
   },
   {
    "agent": "franky",
    "n": 1,
-   "on": "2026-12-22",
+   "on": "2026-12-23",
    "type": "franky_fixed"
   },
   {
-   "agent": "korosensei",
+   "agent": "franky",
+   "n": 5,
+   "on": "2026-12-23",
+   "type": "franky_fixed"
+  },
+  {
+   "agent": "franky",
    "n": 1,
-   "on": "2026-12-22",
+   "on": "2026-12-23",
    "type": "task"
   },
   {
-   "agent": "robin",
+   "agent": "franky",
    "n": 1,
-   "on": "2026-12-22",
-   "type": "routine"
+   "on": "2026-12-23",
+   "type": "task"
   },
   {
    "agent": "nami",
    "n": 1,
-   "on": "2026-12-22",
-   "type": "routine"
-  },
-  {
-   "agent": "nami",
-   "n": 1,
-   "on": "2026-12-22",
+   "on": "2026-12-23",
    "type": "routine"
   },
   {
    "agent": "robin",
    "n": 1,
-   "on": "2026-12-22",
+   "on": "2026-12-23",
    "type": "routine"
   },
   {
    "agent": "franky",
    "n": 1,
-   "on": "2026-12-22",
+   "on": "2026-12-23",
    "type": "franky_fixed"
   },
   {
-   "agent": "korosensei",
+   "agent": "nami",
    "n": 1,
-   "on": "2026-12-22",
+   "on": "2026-12-23",
+   "type": "routine"
+  },
+  {
+   "agent": "franky",
+   "n": 1,
+   "on": "2026-12-23",
    "type": "task"
   },
   {
    "agent": "korosensei",
    "n": 1,
-   "on": "2026-12-22",
+   "on": "2026-12-23",
    "type": "task"
   },
   {
    "agent": "nami",
    "n": 1,
-   "on": "2026-12-22",
+   "on": "2026-12-23",
    "type": "routine"
   }
  ],
- "generated_on": "2026-12-22",
+ "generated_on": "2026-12-23",
  "last_action": {
   "agent": "franky",
-  "on": "2026-12-22"
+  "on": "2026-12-23"
  },
  "machine": "machine-1",
  "metrics": {
   "pre_review_blocks": 3,
-  "prs_fixed": 6,
+  "prs_fixed": 8,
   "qa_catches": 0,
-  "tasks": 14
+  "tasks": 21
  },
  "sector": "Engineering",
  "window_days": 7
