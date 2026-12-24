@@ -120,6 +120,22 @@ class LoadTest(unittest.TestCase):
         self.assertEqual(sectors["Engineering"]["machine"], "machine-1")
         self.assertIsNone(sectors["DificilTech"])
 
+    def load_two_in_engineering(self, first, second):
+        with tempfile.TemporaryDirectory() as tmp:
+            folder = Path(tmp)
+            for name, on in (("machine-1", first), ("machine-2", second)):
+                data = sector("Engineering", name, [], generated_on=on)
+                (folder / f"{name}.json").write_text(json.dumps(data), encoding="utf-8")
+            return generate.load(folder)["Engineering"]["machine"]
+
+    def test_same_sector_keeps_most_recent_machine(self):
+        self.assertEqual(self.load_two_in_engineering("2026-12-23", "2026-12-14"), "machine-1")
+        self.assertEqual(self.load_two_in_engineering("2026-12-14", "2026-12-23"), "machine-2")
+
+    def test_same_sector_ignores_machine_without_valid_date(self):
+        self.assertEqual(self.load_two_in_engineering("2026-12-23", "x"), "machine-1")
+        self.assertEqual(self.load_two_in_engineering("x", "2026-12-23"), "machine-2")
+
 
 class ShipsLogTest(unittest.TestCase):
     def test_feed_shows_only_the_day(self):
