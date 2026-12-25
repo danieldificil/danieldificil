@@ -10,6 +10,42 @@
  ],
  "events": [
   {
+   "agent": "chopper",
+   "n": 1,
+   "on": "2026-12-24",
+   "type": "task"
+  },
+  {
+   "agent": "korosensei",
+   "n": 1,
+   "on": "2026-12-24",
+   "type": "task"
+  },
+  {
+   "agent": "nami",
+   "n": 1,
+   "on": "2026-12-24",
+   "type": "routine"
+  },
+  {
+   "agent": "nami",
+   "n": 1,
+   "on": "2026-12-24",
+   "type": "routine"
+  },
+  {
+   "agent": "nami",
+   "n": 1,
+   "on": "2026-12-24",
+   "type": "routine"
+  },
+  {
+   "agent": "nami",
+   "n": 1,
+   "on": "2026-12-23",
+   "type": "delivery"
+  },
+  {
    "agent": "franky",
    "n": 2,
    "on": "2026-12-23",
@@ -44,55 +80,19 @@
    "n": 1,
    "on": "2026-12-23",
    "type": "routine"
-  },
-  {
-   "agent": "robin",
-   "n": 1,
-   "on": "2026-12-23",
-   "type": "routine"
-  },
-  {
-   "agent": "franky",
-   "n": 1,
-   "on": "2026-12-23",
-   "type": "franky_fixed"
-  },
-  {
-   "agent": "nami",
-   "n": 1,
-   "on": "2026-12-23",
-   "type": "routine"
-  },
-  {
-   "agent": "franky",
-   "n": 1,
-   "on": "2026-12-23",
-   "type": "task"
-  },
-  {
-   "agent": "korosensei",
-   "n": 1,
-   "on": "2026-12-23",
-   "type": "task"
-  },
-  {
-   "agent": "nami",
-   "n": 1,
-   "on": "2026-12-23",
-   "type": "routine"
   }
  ],
- "generated_on": "2026-12-23",
+ "generated_on": "2026-12-24",
  "last_action": {
-  "agent": "franky",
-  "on": "2026-12-23"
+  "agent": "chopper",
+  "on": "2026-12-24"
  },
  "machine": "machine-1",
  "metrics": {
   "pre_review_blocks": 3,
-  "prs_fixed": 8,
+  "prs_fixed": 6,
   "qa_catches": 0,
-  "tasks": 21
+  "tasks": 18
  },
  "sector": "Engineering",
  "window_days": 7
