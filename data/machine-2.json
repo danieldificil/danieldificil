@@ -13,67 +13,85 @@
   {
    "agent": "franky",
    "n": 1,
-   "on": "2026-12-24",
+   "on": "2026-12-25",
+   "type": "routine"
+  },
+  {
+   "agent": "vegapunk",
+   "n": 1,
+   "on": "2026-12-25",
+   "type": "routine"
+  },
+  {
+   "agent": "chopper",
+   "n": 1,
+   "on": "2026-12-25",
+   "type": "routine"
+  },
+  {
+   "agent": "korosensei",
+   "n": 1,
+   "on": "2026-12-25",
+   "type": "routine"
+  },
+  {
+   "agent": "franky",
+   "n": 1,
+   "on": "2026-12-25",
+   "type": "routine"
+  },
+  {
+   "agent": "nami",
+   "n": 1,
+   "on": "2026-12-25",
+   "type": "routine"
+  },
+  {
+   "agent": "nami",
+   "n": 1,
+   "on": "2026-12-25",
+   "type": "routine"
+  },
+  {
+   "agent": "franky",
+   "n": 1,
+   "on": "2026-12-25",
    "type": "franky_fixed"
   },
   {
    "agent": "nami",
    "n": 1,
-   "on": "2026-12-24",
+   "on": "2026-12-25",
    "type": "routine"
   },
   {
    "agent": "nami",
    "n": 1,
-   "on": "2026-12-24",
+   "on": "2026-12-25",
    "type": "routine"
   },
   {
    "agent": "nami",
    "n": 1,
-   "on": "2026-12-24",
+   "on": "2026-12-25",
    "type": "routine"
   },
   {
    "agent": "nami",
    "n": 1,
-   "on": "2026-12-24",
-   "type": "routine"
-  },
-  {
-   "agent": "nami",
-   "n": 1,
-   "on": "2026-12-21",
-   "type": "routine"
-  },
-  {
-   "agent": "nami",
-   "n": 1,
-   "on": "2026-12-21",
-   "type": "routine"
-  },
-  {
-   "agent": "nami",
-   "n": 1,
-   "on": "2026-12-21",
-   "type": "routine"
-  },
-  {
-   "agent": "nami",
-   "n": 1,
-   "on": "2026-12-21",
+   "on": "2026-12-25",
    "type": "routine"
   }
  ],
- "generated_on": "2026-12-24",
+ "generated_on": "2026-12-25",
  "last_action": {
   "agent": "franky",
-  "on": "2026-12-24"
+  "on": "2026-12-25"
  },
  "machine": "machine-2",
  "metrics": {
   "pre_review_blocks": 1,
-  "prs_fixed": 1,
+  "prs_fixed": 2,
   "qa_catches": 0,
   "tasks": 0
  },
