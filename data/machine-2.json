@@ -11,6 +11,18 @@
  ],
  "events": [
   {
+   "agent": "nami",
+   "n": 1,
+   "on": "2026-12-28",
+   "type": "routine"
+  },
+  {
+   "agent": "nami",
+   "n": 1,
+   "on": "2026-12-28",
+   "type": "routine"
+  },
+  {
    "agent": "franky",
    "n": 1,
    "on": "2026-12-28",
@@ -66,18 +78,6 @@
   },
   {
    "agent": "vegapunk",
-   "n": 1,
-   "on": "2026-12-25",
-   "type": "routine"
-  },
-  {
-   "agent": "chopper",
-   "n": 1,
-   "on": "2026-12-25",
-   "type": "routine"
-  },
-  {
-   "agent": "korosensei",
    "n": 1,
    "on": "2026-12-25",
    "type": "routine"
@@ -85,7 +85,7 @@
  ],
  "generated_on": "2026-12-28",
  "last_action": {
-  "agent": "franky",
+  "agent": "nami",
   "on": "2026-12-28"
  },
  "machine": "machine-2",
