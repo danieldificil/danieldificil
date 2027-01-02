@@ -13,87 +13,87 @@
   {
    "agent": "franky",
    "n": 1,
-   "on": "2026-12-31",
-   "type": "franky_fixed"
-  },
-  {
-   "agent": "nami",
-   "n": 1,
-   "on": "2026-12-31",
-   "type": "routine"
-  },
-  {
-   "agent": "nami",
-   "n": 1,
-   "on": "2026-12-31",
-   "type": "routine"
-  },
-  {
-   "agent": "nami",
-   "n": 1,
-   "on": "2026-12-31",
-   "type": "routine"
-  },
-  {
-   "agent": "nami",
-   "n": 1,
-   "on": "2026-12-31",
-   "type": "routine"
-  },
-  {
-   "agent": "nami",
-   "n": 1,
-   "on": "2026-12-30",
-   "type": "routine"
-  },
-  {
-   "agent": "nami",
-   "n": 1,
-   "on": "2026-12-30",
+   "on": "2027-01-01",
    "type": "routine"
   },
   {
    "agent": "vegapunk",
    "n": 1,
-   "on": "2026-12-30",
+   "on": "2027-01-01",
+   "type": "routine"
+  },
+  {
+   "agent": "chopper",
+   "n": 1,
+   "on": "2027-01-01",
+   "type": "routine"
+  },
+  {
+   "agent": "korosensei",
+   "n": 1,
+   "on": "2027-01-01",
+   "type": "routine"
+  },
+  {
+   "agent": "franky",
+   "n": 1,
+   "on": "2027-01-01",
+   "type": "routine"
+  },
+  {
+   "agent": "nami",
+   "n": 1,
+   "on": "2027-01-01",
+   "type": "routine"
+  },
+  {
+   "agent": "nami",
+   "n": 1,
+   "on": "2027-01-01",
+   "type": "routine"
+  },
+  {
+   "agent": "nami",
+   "n": 1,
+   "on": "2027-01-01",
+   "type": "routine"
+  },
+  {
+   "agent": "nami",
+   "n": 1,
+   "on": "2027-01-01",
+   "type": "routine"
+  },
+  {
+   "agent": "nami",
+   "n": 1,
+   "on": "2027-01-01",
+   "type": "routine"
+  },
+  {
+   "agent": "vegapunk",
+   "n": 1,
+   "on": "2027-01-01",
    "type": "task"
   },
   {
    "agent": "nami",
    "n": 1,
-   "on": "2026-12-30",
-   "type": "routine"
-  },
-  {
-   "agent": "nami",
-   "n": 1,
-   "on": "2026-12-30",
-   "type": "routine"
-  },
-  {
-   "agent": "nami",
-   "n": 1,
-   "on": "2026-12-29",
-   "type": "routine"
-  },
-  {
-   "agent": "nami",
-   "n": 1,
-   "on": "2026-12-29",
+   "on": "2027-01-01",
    "type": "routine"
   }
  ],
- "generated_on": "2026-12-31",
+ "generated_on": "2027-01-01",
  "last_action": {
   "agent": "franky",
-  "on": "2026-12-31"
+  "on": "2027-01-01"
  },
  "machine": "machine-2",
  "metrics": {
   "pre_review_blocks": 0,
-  "prs_fixed": 5,
+  "prs_fixed": 4,
   "qa_catches": 0,
-  "tasks": 2
+  "tasks": 3
  },
  "sector": "DificilTech",
  "window_days": 7
